@@ -1,0 +1,30 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables & credentials (never commit secrets/tokens)
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+.netrc
+
+# Local vector store / OS artifacts
+chroma_db/
+.DS_Store
+Thumbs.db
